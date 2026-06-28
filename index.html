@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechBrief | API News Explorer</title>
+  <meta name="description" content="A frontend take-home interview project using a public API with working sorting and filtering." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="#">TechBrief</a>
+      <a href="#articles">Articles</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <section class="hero">
+      <p class="eyebrow">Frontend Take-Home Project</p>
+      <h1>API-powered article explorer.</h1>
+      <p>
+        Browse articles loaded from a public API. Search by title and sort results alphabetically or by date.
+      </p>
+    </section>
+  </header>
+
+  <main>
+    <section class="toolbar" aria-label="Article controls">
+      <div class="control-group">
+        <label for="searchInput">Search articles</label>
+        <input id="searchInput" type="search" placeholder="Search by title..." />
+      </div>
+
+      <div class="control-group">
+        <label for="sortSelect">Sort by</label>
+        <select id="sortSelect">
+          <option value="newest">Newest to oldest</option>
+          <option value="oldest">Oldest to newest</option>
+          <option value="az">Alphabetical A to Z</option>
+          <option value="za">Alphabetical Z to A</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="status" id="statusMessage" aria-live="polite">
+      Loading articles...
+    </section>
+
+    <section class="article-count" id="articleCount"></section>
+
+    <section class="articles-grid" id="articles" aria-label="Article list"></section>
+
+    <section class="about" id="about">
+      <h2>About this project</h2>
+      <p>
+        This project was built to demonstrate real-world frontend skills: API fetching, loading/error states,
+        DOM rendering, search, accurate sorting, responsive layout, and clean project organization.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Built by <strong>Shannon Curtis</strong></p>
+    <p>Frontend Developer Take-Home Project • API Sorting Demo</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
